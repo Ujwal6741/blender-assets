@@ -56,6 +56,4 @@ A collection of **12 game- and AR/VR-ready 3D assets** (environments + survival 
 
 ## Author
 
-**Ujwal R** — BCA, CHRIST (Deemed To Be University), Bangalore  
-- GitHub: [github.com/Ujwal6741](https://github.com/Ujwal6741)  
-- UE5 Game Project: [amusementpark-ue5](https://github.com/Ujwal6741/amusementpark-ue5)
+**Ujwal R** 
