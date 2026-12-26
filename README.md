@@ -8,7 +8,7 @@ A general-purpose collection of **3D scenes, dioramas, environments, props, and 
 
 | Category | Assets | Total Triangles | Formats |
 | :--- | :---: | :---: | :---: |
-| **Scenes & Dioramas** | 1 | 124,097 | `.blend` |
+| **Scenes & Dioramas** | 1 | 124,097 | `.blend`, `.fbx` |
 | **Environments** | 3 | 178,696 | `.fbx` |
 | **Props & Vehicles** | 9 | 73,378 | `.fbx` |
 | **Total** | **13** | **376,171** | **`.blend` / `.fbx`** |
@@ -38,7 +38,7 @@ blender-assets/
 
 | Metric | Details |
 | :--- | :--- |
-| **File** | [retro_bedroom_diorama.blend](assets/scenes/retro_bedroom_diorama.blend) *(38.2 MB — textures packed)* |
+| **Files** | [retro_bedroom_diorama.blend](assets/scenes/retro_bedroom_diorama.blend) *(38.2 MB — packed)* · [retro_bedroom_diorama.fbx](assets/scenes/retro_bedroom_diorama.fbx) *(40.3 MB — embedded textures + animation)* |
 | **Geometry** | **230** mesh objects (**248** total) · **94,511** verts · **124,097** tris |
 | **Materials & Textures** | **98** materials · **19** packed image textures (incl. **15** unique retro posters) |
 | **Dimensions** | `4.2 × 3.8 × 2.7 m` interior room cutaway (plus exterior foliage) |
@@ -92,7 +92,7 @@ blender-assets/
   - **Unreal Engine 5:** Drag any `.fbx` into the Content Browser (enable *Combine Meshes* for single-piece props).
   - **Unity:** Drop the `.fbx` directly into your `Assets/` folder.
 
-> **Note:** `retro_bedroom_diorama.blend`, `Bunker.fbx`, and `FloodedSmallCity.fbx` include packed textures. Other FBX assets use clean material slots ready for custom PBR texturing or engine shaders.
+> **Note:** `retro_bedroom_diorama.blend`, `retro_bedroom_diorama.fbx`, `Bunker.fbx`, and `FloodedSmallCity.fbx` include packed/embedded textures. Other FBX assets use clean material slots ready for custom PBR texturing or engine shaders.
 
 ---
 
