@@ -1,24 +1,64 @@
-# 3D Assets — AR/VR & Disaster Survival Collection (Blender / FBX)
+# Blender Assets Library
 
-![3D Assets Showcase Banner](previews/hero_banner.jpg)
-
-A collection of **12 game- and AR/VR-ready 3D assets** (environments + survival props) exported in **FBX** format (`~252,074` triangles total), organized for quick use in **Unreal Engine 5**, **Unity**, **Blender**, and **Sketchfab**.
+A general-purpose collection of **3D scenes, dioramas, environments, props, and vehicles** built in **Blender**, organized for easy reuse across **Blender**, **Unity**, **Unreal Engine 5**, **AR/VR projects**, and personal renders.
 
 ---
 
-## Asset Summary
+## Asset Library Summary
 
-| Category | Assets | Total Triangles | Format |
+| Category | Assets | Total Triangles | Formats |
 | :--- | :---: | :---: | :---: |
+| **Scenes & Dioramas** | 1 | 124,097 | `.blend` |
 | **Environments** | 3 | 178,696 | `.fbx` |
-| **Survival Props & Vehicles** | 9 | 73,378 | `.fbx` |
-| **Total** | **12** | **252,074** | **FBX (v7400)** |
+| **Props & Vehicles** | 9 | 73,378 | `.fbx` |
+| **Total** | **13** | **376,171** | **`.blend` / `.fbx`** |
 
-> Studio preview renders below were generated directly from the `.fbx` files in **Blender 5.2 (EEVEE, AgX)** using 3-point lighting.
+> Previews were rendered directly from the source assets in **Blender 5.2 (EEVEE, AgX)**.
+
+---
+
+## Repository Structure
+
+```text
+blender-assets/
+├── assets/
+│   ├── scenes/         # Complete animated scenes & dioramas (.blend)
+│   ├── environments/   # Game-ready & architectural environments (.fbx / .blend)
+│   └── props/          # Standalone furniture, electronics, survival & hero props
+└── previews/           # Rendered showcase thumbnails & detail shots
+```
+
+---
+
+## Scenes & Dioramas
+
+### Retro Maximalist Bedroom Diorama
+
+![Retro Maximalist Bedroom Diorama — Golden Hour](previews/retro_bedroom_diorama.jpg)
+
+| Metric | Details |
+| :--- | :--- |
+| **File** | [retro_bedroom_diorama.blend](assets/scenes/retro_bedroom_diorama.blend) *(38.2 MB — textures packed)* |
+| **Geometry** | **230** mesh objects (**248** total) · **94,511** verts · **124,097** tris |
+| **Materials & Textures** | **98** materials · **19** packed image textures (incl. **15** unique retro posters) |
+| **Dimensions** | `4.2 × 3.8 × 2.7 m` interior room cutaway (plus exterior foliage) |
+| **Collections** | `01_Architecture`, `02_Furniture`, `03_WallDecor`, `04_HeroProps`, `05_Lighting_FX`, `06_Camera` |
+| **Animation & Cameras** | **360 frames @ 30 FPS** (12s multi-camera edit with **5** marker-cut cameras, sunset-to-twilight lighting shift, lava lamp blobs, CRT scanlines, swaying foliage/pothos, rocking chair, clock pendulum, blinking VU meter & dust motes) |
+| **Renderer** | **Blender 5.2 — EEVEE** (Raytracing enabled, AgX Medium High Contrast, Fog Glow + Lens Dispersion compositor) — Cycles-compatible shaders |
+
+| Desk & Retro Media Rack | Unique Poster Gallery Wall |
+| :---: | :---: |
+| <img src="previews/retro_bedroom_diorama_desk.jpg" width="420" alt="Desk and Retro Media Rack" /> | <img src="previews/retro_bedroom_diorama_wall.jpg" width="420" alt="Unique Poster Gallery Wall" /> |
+
+| Lava Lamp & Nightstand Detail | Cozy Twilight Outro |
+| :---: | :---: |
+| <img src="previews/retro_bedroom_diorama_lava.jpg" width="420" alt="Lava Lamp and Nightstand" /> | <img src="previews/retro_bedroom_diorama_twilight.jpg" width="420" alt="Twilight Outro" /> |
 
 ---
 
 ## Environments
+
+![Environments & Survival Showcase Banner](previews/hero_banner.jpg)
 
 | Preview | Asset | Details | File |
 | :---: | :--- | :--- | :--- |
@@ -28,7 +68,7 @@ A collection of **12 game- and AR/VR-ready 3D assets** (environments + survival 
 
 ---
 
-## Survival Props & Vehicles
+## Props & Vehicles
 
 | Preview | Asset | Details | File |
 | :---: | :--- | :--- | :--- |
@@ -46,14 +86,16 @@ A collection of **12 game- and AR/VR-ready 3D assets** (environments + survival 
 
 ## How to Use
 
-- **Blender:** `File → Import → FBX (.fbx)`
-- **Unreal Engine 5:** Drag any `.fbx` into the Content Browser (enable *Combine Meshes* for single-piece props).
-- **Unity:** Drop the `.fbx` directly into your `Assets/` folder.
+- **`.blend` scenes & dioramas (Blender 5.2+):** Open directly in Blender—all textures are packed inside the file. For animated scenes, press **Spacebar** in Camera View (`Numpad 0`) to preview timeline cuts and animations.
+- **`.fbx` models (Blender / Unity / Unreal Engine 5):**
+  - **Blender:** `File → Import → FBX (.fbx)`
+  - **Unreal Engine 5:** Drag any `.fbx` into the Content Browser (enable *Combine Meshes* for single-piece props).
+  - **Unity:** Drop the `.fbx` directly into your `Assets/` folder.
 
-> **Note:** `Bunker.fbx` and `FloodedSmallCity.fbx` include packed textures inside the FBX. All other assets use clean material slots ready for custom PBR texturing or engine shaders.
+> **Note:** `retro_bedroom_diorama.blend`, `Bunker.fbx`, and `FloodedSmallCity.fbx` include packed textures. Other FBX assets use clean material slots ready for custom PBR texturing or engine shaders.
 
 ---
 
 ## Author
 
-**Ujwal R** 
+**Ujwal R**
